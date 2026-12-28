@@ -4,13 +4,13 @@
 
 ## Programma
 
-| # | Lezione | Stato |
+| # | Lezione | Cosa impari |
 |---|---|---|
-| 1 | Presentarsi in un team tecnico | in arrivo |
-| 2 | [Daily stand-up: yesterday / today / blockers](02-stand-up.md) | ✅ disponibile |
-| 3 | Meeting e call: interrompere, chiarire, essere d'accordo o no | in arrivo |
-| 4 | Email tecniche e ticket | in arrivo |
-| 5 | Spiegare una pipeline ETL | in arrivo |
-| 6 | Descrivere un bug o un incidente | in arrivo |
-| 7 | Lessico SQL, dati e reporting | in arrivo |
-| 8 | Presentare risultati e dashboard | in arrivo |
+| 1 | [Presentarsi in un team tecnico](01-presentarsi.md) | ruolo, esperienza, *for/since* |
+| 2 | [Daily stand-up](02-stand-up.md) | *yesterday / today / blockers* |
+| 3 | [Meeting e call](03-meeting.md) | intervenire, chiarire, essere d'accordo o no |
+| 4 | [Email tecniche e ticket](04-email-ticket.md) | richieste cortesi, ticket chiari |
+| 5 | [Spiegare una pipeline ETL](05-pipeline-etl.md) | sequenze, passivo |
+| 6 | [Descrivere un bug o un incidente](06-bug-incidenti.md) | impatto, causa, soluzione |
+| 7 | [Lessico SQL, dati e reporting](07-lessico-sql.md) | leggere una query, numeri |
+| 8 | [Presentare risultati e dashboard](08-presentare-risultati.md) | grafici, trend, messaggio principale |

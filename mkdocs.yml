@@ -1,6 +1,5 @@
 site_name: English by Claude
 site_description: Corsi pratici di inglese per il lavoro
-# Dopo aver creato il repository su GitHub, sostituisci TUO-UTENTE con il tuo nome utente
 site_url: https://josejarai.github.io/corso-english/
 repo_url: https://github.com/JoseJaraI/corso-english
 
@@ -41,10 +40,31 @@ nav:
   - Home: index.md
   - Data & IT:
       - Il percorso: data-it/index.md
+      - "Lezione 1 – Presentarsi in un team": data-it/01-presentarsi.md
       - "Lezione 2 – Daily stand-up": data-it/02-stand-up.md
+      - "Lezione 3 – Meeting e call": data-it/03-meeting.md
+      - "Lezione 4 – Email tecniche e ticket": data-it/04-email-ticket.md
+      - "Lezione 5 – Spiegare una pipeline ETL": data-it/05-pipeline-etl.md
+      - "Lezione 6 – Bug e incidenti": data-it/06-bug-incidenti.md
+      - "Lezione 7 – Lessico SQL e reporting": data-it/07-lessico-sql.md
+      - "Lezione 8 – Presentare risultati": data-it/08-presentare-risultati.md
   - Segreteria & Ufficio:
       - Il percorso: segreteria/index.md
+      - "Lezione 1 – Telefonate": segreteria/01-telefonate.md
+      - "Lezione 2 – Agenda e appuntamenti": segreteria/02-agenda.md
+      - "Lezione 3 – Email formali": segreteria/03-email-formali.md
+      - "Lezione 4 – Accoglienza clienti": segreteria/04-accoglienza.md
+      - "Lezione 5 – Riunioni e viaggi": segreteria/05-riunioni-viaggi.md
+      - "Lezione 6 – Gestire reclami": segreteria/06-reclami.md
+      - "Lezione 7 – Small talk": segreteria/07-small-talk.md
   - British English:
       - Il percorso: british/index.md
+      - "Lezione 1 – Vocabolario UK e US": british/01-uk-us.md
+      - "Lezione 2 – Ortografia": british/02-ortografia.md
+      - "Lezione 3 – Pronuncia e schwa": british/03-pronuncia.md
+      - "Lezione 4 – Espressioni e modi di dire": british/04-espressioni.md
+      - "Lezione 5 – Cortesia e understatement": british/05-cortesia.md
+      - "Lezione 6 – Situazioni quotidiane": british/06-situazioni.md
+      - "Lezione 7 – Accenti": british/07-accenti.md
   - Risorse:
       - Modello di lezione: risorse/modello-lezione.md
