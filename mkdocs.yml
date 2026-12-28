@@ -1,8 +1,8 @@
 site_name: English by Claude
 site_description: Corsi pratici di inglese per il lavoro
 # Dopo aver creato il repository su GitHub, sostituisci TUO-UTENTE con il tuo nome utente
-site_url: https://TUO-UTENTE.github.io/corso-english/
-repo_url: https://github.com/TUO-UTENTE/corso-english
+site_url: https://josejarai.github.io/corso-english/
+repo_url: https://github.com/JoseJaraI/corso-english
 
 theme:
   name: material
